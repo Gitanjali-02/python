@@ -9,4 +9,4 @@ def countFrequency(arr):
                 arr1[j] += 1
                 break
     return arr1
-print("Frequency Array Using Index Mapping :",countFrequency(arr))
+print("Frequency Array Using Index Mapping :",countFrequency(arr))Sai@1234
